@@ -1,0 +1,10 @@
+{
+  "scanDirs": [
+    "src/components",
+    "src/hooks",
+    "src/services",
+    "src/pages"
+  ],
+  "ignoreDirs": ["node_modules", "dist", ".next", "build"],
+  "frameworkHint": "react"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "@zhanglichen/create-ai-context",
+  "version": "1.0.2",
+  "description": "Bootstrap .ai context layer for AI coding tools (Codex/Cursor/Claude/Aider).",
+  "license": "MIT",
+  "author": "zhanglichen",
+  "type": "commonjs",
+  "bin": {
+    "create-ai-context": "bin/create-ai-context.js"
+  },
+  "files": [
+    "bin/",
+    "templates/",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "codex",
+    "cursor",
+    "claude",
+    "aider",
+    "scaffold",
+    "cli",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-org-or-user>/create-ai-context.git"
+  },
+  "bugs": {
+    "url": "https://github.com/<your-org-or-user>/create-ai-context/issues"
+  },
+  "homepage": "https://github.com/<your-org-or-user>/create-ai-context#readme",
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "scripts": {
+    "prepack": "node -e \"console.log('packing...')\"",
+    "test:local": "node bin/create-ai-context.js --yes"
+  }
+}

@@ -1,0 +1,9 @@
+.ai/AI_CONTEXT.json
+.ai/COMPONENT_*.*
+.ai/HOOK_*.json
+.ai/API_*.json
+.ai/ROUTE_*.json
+.ai/DEP_*.json
+.ai/*_GRAPH.json
+.ai/*_MAP.json
+.ai/*_TREE.json
