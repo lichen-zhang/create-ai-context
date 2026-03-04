@@ -1,6 +1,6 @@
 {
   "name": "@zhanglichen/create-ai-context",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Bootstrap .ai context layer for AI coding tools (Codex/Cursor/Claude/Aider).",
   "license": "MIT",
   "author": "zhanglichen",
