@@ -31,12 +31,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-org-or-user>/create-ai-context.git"
+    "url": "git+https://github.com/zhanglichen/create-ai-context.git"
   },
   "bugs": {
-    "url": "https://github.com/<your-org-or-user>/create-ai-context/issues"
+    "url": "https://github.com/zhanglichen/create-ai-context/issues"
   },
-  "homepage": "https://github.com/<your-org-or-user>/create-ai-context#readme",
+  "homepage": "https://github.com/zhanglichen/create-ai-context#readme",
   "dependencies": {
     "prompts": "^2.4.2"
   },
